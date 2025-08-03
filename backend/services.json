@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nom": "Soin du visage classique",
+    "description": "Un nettoyage en profondeur, exfoliation, et hydratation pour tous les types de peau.",
+    "duree": 60,
+    "prix": 50
+  },
+  {
+    "id": 2,
+    "nom": "Soin du visage anti-âge",
+    "description": "Un traitement spécialisé pour réduire les ridules et améliorer l'élasticité de la peau.",
+    "duree": 75,
+    "prix": 75
+  },
+  {
+    "id": 3,
+    "nom": "Microdermabrasion",
+    "description": "Une technique d'exfoliation non invasive pour rajeunir la peau.",
+    "duree": 45,
+    "prix": 90
+  },
+  {
+    "id": 4,
+    "nom": "Peeling chimique",
+    "description": "Un traitement pour améliorer la texture de la peau et traiter les imperfections.",
+    "duree": 50,
+    "prix": 120
+  }
+]

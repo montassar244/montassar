@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation de Soins</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Centre de Soins de la Peau</h1>
+        <p>Planifiez votre prochain soin avec nous.</p>
+
+        <section id="services-section">
+            <h2>Nos Services</h2>
+            <div id="services-list">
+                <!-- Les services seront chargés ici par JavaScript -->
+            </div>
+        </section>
+
+        <section id="booking-section">
+            <h2>Réserver un Soin</h2>
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="service-select">Choisissez un service:</label>
+                    <select id="service-select" name="service" required>
+                        <!-- Les options de service seront chargées ici -->
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Date:</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Heure:</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+                <div class="form-group">
+                    <label for="name">Votre Nom:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Votre Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <button type="submit">Réserver</button>
+            </form>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
